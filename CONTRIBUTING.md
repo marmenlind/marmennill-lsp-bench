@@ -1,18 +1,18 @@
 # Contributing
 
-This is a personal project I maintain in my free time alongside [Marmennill](https://github.com/marmenlind/marmennill). Thank you for taking a minute to read this before opening an issue or pull request.
+This repository is maintained by Olle Marmenlind alongside [Marmennill](https://github.com/marmenlind/marmennill). This guide was drafted by his AI assistant.
 
-## What pull requests help most
+## Pull requests that help most
 
-- **Server adapters and configs:** Better launch flags, readiness progress tokens, or workspace config wiring for Crystal language servers in `benchmarks/`.
-- **Scoring and false-positive fixes:** Cases where `benchmarks/probe.py` penalizes a valid response or `lsp_audit` flags valid LSP behavior as an error.
-- **New `lsp_audit` checks:** Objective protocol, UTF-16, or edit-resilience checks paired with a fault-injection mode in `lsp_audit/tests/mock_lsp.py` and verified against at least two real Crystal LSPs.
+- **Server adapters and configs:** Better launch flags, readiness progress tokens, or workspace config files for Crystal language servers in `benchmarks/`.
+- **Fairness and false-positive fixes:** Cases where `benchmarks/probe.py` penalizes a valid reply or `lsp_audit` flags valid LSP behavior as a failure.
+- **New `lsp_audit` checks:** Objective protocol, UTF-16, or edit-resilience checks paired with a fault-injection case in `lsp_audit/tests/mock_lsp.py` and verified against at least two real Crystal LSPs.
 
-Please open an issue before making large changes to the frozen `v1` probe set or scoring rules so we can agree on the scope first.
+Open an issue first before changing the frozen `v1` probe set or scoring rules.
 
 ## Reporting false positives or bugs
 
-Please search open and closed issues first. When filing a report, include:
+Check open and closed issues first, then include:
 
 - The language server name, version or commit, and launch command.
 - The target Crystal repository and commit.
@@ -21,11 +21,11 @@ Please search open and closed issues first. When filing a report, include:
 
 ## AI usage
 
-Marmennill and the tools in this repository are built with heavy AI assistance, so AI is welcome as a tool here. For outside contributions, I ask three things:
+Marmennill and the tools in this repository are built with heavy AI assistance, so AI-assisted PRs are welcome:
 
-- **Disclose it:** Mention the tool you used and roughly how much of the change was AI-assisted.
-- **Understand the change:** Be able to explain what your code does and why it handles edge cases without relying on an agent to answer review questions.
-- **Edit what you post:** Review and trim AI-written issues and pull request descriptions before submitting. Short, direct reports are much easier to review than generated walls of text.
+- **Disclose it:** State the tool you used and roughly what part it wrote.
+- **Verify it yourself:** Run the offline tests and test against a real LSP binary, and be able to explain what the change does without pasting agent reasoning back into review threads.
+- **Trim generated text:** Edit AI-written issues and PR descriptions down to the point instead of submitting walls of boilerplate.
 
 ## Running tests locally
 
@@ -36,4 +36,4 @@ python3 -m unittest discover -s lsp_audit/tests -t . -v
 python3 -m unittest discover -s benchmarks -v
 ```
 
-Note that `lsp_audit/tests/test_lex_and_protocol.py` enforces a 450-line ceiling on every module inside `lsp_audit/` to keep checks small and readable.
+`lsp_audit/tests/test_lex_and_protocol.py` enforces a 450-line limit on every module inside `lsp_audit/` to keep individual checks small and readable.
