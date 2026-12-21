@@ -2,7 +2,8 @@ FROM crystallang/crystal:1.22.3
 
 ENV DEBIAN_FRONTEND=noninteractive \
     GIT_TERMINAL_PROMPT=0 \
-    CRYSTAL_CACHE_DIR=/tmp/crystal-cache
+    CRYSTAL_CACHE_DIR=/tmp/crystal-cache \
+    LLVM_CONFIG=/usr/bin/llvm-config-22
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     git \
@@ -12,7 +13,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     g++ \
     pkg-config \
     python3 \
-    llvm-dev \
+    llvm-22-dev \
     libssl-dev \
     libevent-dev \
     libpcre2-dev \

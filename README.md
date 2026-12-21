@@ -42,7 +42,16 @@ Reports are written to `audit-reports/` as both JSON and Markdown, including a c
 - Latest Crystal LSP results: [benchmarks/RESULTS.md](./benchmarks/RESULTS.md)
 - Latest cross-language results: [benchmarks/CROSS_LANGUAGE.md](./benchmarks/CROSS_LANGUAGE.md)
 
-### Reproduce benchmarks in Docker
+### Benchmark your own server on a pinned project
+
+Pass optional project names to `setup_corpora.sh` (or omit them to fetch all four) and point `--server` at your LSP binary:
+
+```sh
+benchmarks/setup_corpora.sh kemal crystal-db lavinmq
+python3 benchmarks/run_benchmarks.py --project kemal --server mylsp=/path/to/mylsp --verbose
+```
+
+### Reproduce timed runs in Docker
 
 Benchmark runs use Linux `/proc` for process-tree RSS sampling and benefit from consistent CPU and memory caps. Build the included Crystal 1.22.3 image and run inside a capped container:
 

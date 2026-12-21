@@ -11,7 +11,7 @@ from lsp_audit.edit_fuzz import run_edit_fuzz
 from lsp_audit.metamorphic import run_metamorphic_checks
 from lsp_audit.protocol_client import ProtocolClient
 from lsp_audit.protocol_validator import LineCache
-from lsp_audit.report import write_audit_reports
+from lsp_audit.report import deduplicate_findings, write_audit_reports
 from lsp_audit.types import AuditConfig, Finding, RepoAuditResult, StatsTracker
 import random
 
@@ -139,7 +139,11 @@ def main(argv: list[str] | None = None) -> int:
     jpath, mpath = write_audit_reports(results, Path(args.out_dir))
     print(f"Wrote {jpath} and {mpath}")
     for r in results:
-        print(f"  [{r.repo}] duration={r.duration_s:.1f}s findings={len(r.findings)} vacuous={len(r.vacuous_checks)}")
+        unique = deduplicate_findings(r.findings)
+        print(f"  [{r.repo}] duration={r.duration_s:.1f}s findings={len(unique)} unique ({len(r.findings)} total) vacuous={len(r.vacuous_checks)}")
+        for f in unique:
+            occ = f.repro.get("occurrences", 1)
+            print(f"    [{f.severity.upper()}] {f.check_id} {f.file}:{f.line_0b + 1}:{f.col_utf16} (x{occ}): {f.summary}")
     if args.fail_on_findings and any(r.findings for r in results):
         return 1
     return 0
