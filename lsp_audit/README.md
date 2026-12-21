@@ -1,5 +1,7 @@
 # LSP Audit
 
+> Documented by an AI assistant on behalf of Olle Marmenlind.
+
 `lsp_audit` is an automated fuzzer and protocol checker for Crystal language servers. It talks directly to any stdio LSP binary, needs no Crystal compiler or Docker, and keeps all buffer mutations in memory without touching files on disk.
 
 ## Usage
