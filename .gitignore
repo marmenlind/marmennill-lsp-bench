@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+audit-reports/
+bin/
+benchmarks/corpora/
+benchmarks/results/latest.json
+benchmarks/results/latest.md
+benchmarks/cross_language/results/latest.json
+benchmarks/cross_language/results/latest.md
