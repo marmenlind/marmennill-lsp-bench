@@ -9,7 +9,7 @@ Use Git, Python 3.10 or later, Crystal 1.22.3, Shards and matching LLVM developm
 From the repository root, put the Crystal language servers you want to test on `PATH` (or pass `--server name=/absolute/path`) and run:
 
 ```sh
-benchmarks/setup_corpora.sh
+benchmarks/setup_corpora.sh   # or pass a subset, e.g. kemal crystal-db lavinmq
 python3 benchmarks/sample_probes.py --check
 python3 benchmarks/verify_probes.py
 python3 benchmarks/run_benchmarks.py --context
@@ -35,7 +35,7 @@ The runner writes `benchmarks/results/latest.json` and `latest.md`, prints table
 
 ## Benchmark your own Crystal project
 
-Install the project's dependencies and build Marmennill as above. Run these commands from this checkout.
+Install the project's dependencies and put the LSP binary on `PATH` (or pass `--server NAME=PATH`). Run these commands from this checkout.
 
 ```sh
 python3 benchmarks/sample_probes.py --repo /path/to/my_app --output /tmp/my_probes.json
