@@ -8,7 +8,7 @@ This repository is maintained by Olle Marmenlind alongside [Marmennill](https://
 - **Fairness and false-positive fixes:** Cases where `benchmarks/probe.py` penalizes a valid reply or `lsp_audit` flags valid LSP behavior as a failure.
 - **New `lsp_audit` checks:** Objective protocol, UTF-16, or edit-resilience checks paired with a fault-injection case in `lsp_audit/tests/mock_lsp.py` and verified against at least two real Crystal LSPs.
 
-Open an issue first before changing the frozen `v1` probe set or scoring rules.
+Open an issue first before changing the frozen `v2` probe set or scoring rules.
 
 ## Reporting false positives or bugs
 
