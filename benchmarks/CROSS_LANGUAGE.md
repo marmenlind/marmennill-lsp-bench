@@ -8,8 +8,9 @@
 
 This benchmark measures startup, request latency, and resident memory across seven workloads in six languages (27.5k–37.4k nonblank production LOC, or 31,297–41,920 total lines each). Crystal is measured on two repositories (`lavinmq` and `marmennill`) using Marmennill, and every other server runs on one project in its own language.
 
-- Each column pairs a different language, compiler toolchain, and codebase, so these numbers give ecosystem context rather than an apples-to-apples server ranking.
-- The 30 hand-selected probes per workload act as a response validity gate so empty or wrong replies never enter timing distributions. See [RESULTS.md](./RESULTS.md) for the 1,265-probe shared-compiler Crystal comparison.
+- Each column pairs a different language, compiler toolchain, and codebase, so these numbers give ecosystem context rather than apples-to-apples comparisons. Equal codebase size does not necessarily mean equal codebase complexity or shape.
+- The 30 hand-selected probes per workload act as a response validity gate so empty or wrong replies never enter timing distributions. They are not a metric of accuracy.
+- See [RESULTS.md](./RESULTS.md) for the 1,265-probe shared-compiler Crystal comparison.
 - Readiness signals and background work differ by server, and the first valid definition can arrive before full analysis completes. Single run per workload.
 
 ## Performance and memory
