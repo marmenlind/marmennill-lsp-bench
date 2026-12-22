@@ -5,26 +5,26 @@
   <rect x="810.00" y="22.00" width="11.00" height="11.00" fill="#DCE9F7" rx="1" stroke="#7BA4CE"/>
   <text x="826.00" y="31.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Best in row</text>
   <text x="112.00" y="94.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="600">Category / Metric</text>
-  <text x="299.75" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" font-weight="600" text-anchor="middle">marmennill</text>
-  <text x="299.75" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">Crystal</text>
+  <text x="299.75" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" text-anchor="middle">marmennill</text>
+  <text x="299.75" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">0.21.0</text>
   <text x="299.75" y="107.00" fill="#6E7781" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" text-anchor="middle">lavinmq</text>
-  <text x="391.25" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" font-weight="600" text-anchor="middle">marmennill</text>
-  <text x="391.25" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">Crystal</text>
+  <text x="391.25" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" text-anchor="middle">marmennill</text>
+  <text x="391.25" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">0.21.0</text>
   <text x="391.25" y="107.00" fill="#6E7781" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" text-anchor="middle">self</text>
-  <text x="482.75" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" font-weight="600" text-anchor="middle">gopls</text>
-  <text x="482.75" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">Go</text>
+  <text x="482.75" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" text-anchor="middle">gopls</text>
+  <text x="482.75" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">0.25.0</text>
   <text x="482.75" y="107.00" fill="#6E7781" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" text-anchor="middle">ergo</text>
-  <text x="574.25" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" font-weight="600" text-anchor="middle">pyright</text>
-  <text x="574.25" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">Python</text>
+  <text x="574.25" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" text-anchor="middle">pyright</text>
+  <text x="574.25" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">1.1.414</text>
   <text x="574.25" y="107.00" fill="#6E7781" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" text-anchor="middle">pytest</text>
-  <text x="665.75" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" font-weight="600" text-anchor="middle">rust-analyzer</text>
-  <text x="665.75" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">Rust</text>
+  <text x="665.75" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" text-anchor="middle">rust-analyzer</text>
+  <text x="665.75" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">0.3.3154</text>
   <text x="665.75" y="107.00" fill="#6E7781" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" text-anchor="middle">ripgrep</text>
-  <text x="757.25" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" font-weight="600" text-anchor="middle">tsserver</text>
-  <text x="757.25" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">TypeScript</text>
+  <text x="757.25" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" text-anchor="middle">tsserver</text>
+  <text x="757.25" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">6.0.3</text>
   <text x="757.25" y="107.00" fill="#6E7781" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" text-anchor="middle">typedoc</text>
-  <text x="848.75" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.6" font-weight="600" text-anchor="middle">zls</text>
-  <text x="848.75" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">Zig</text>
+  <text x="848.75" y="82.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="600" text-anchor="middle">zls</text>
+  <text x="848.75" y="95.00" fill="#57606A" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.6" text-anchor="middle">0.14.0</text>
   <text x="848.75" y="107.00" fill="#6E7781" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5" text-anchor="middle">self</text>
   <line x1="24.00" y1="112.00" x2="894.50" y2="112.00" stroke="#C5CDD6" stroke-width="1.2"/>
   <text x="26.00" y="127.00" fill="#1F2328" font-family="'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="700">Repos</text>
